@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T08:54:29.077Z",
+  "updatedAt": "2026-11-29T09:05:14.216Z",
   "products": [
+    {
+      "id": "p1795943106012",
+      "brand": "LENOVO",
+      "name": "Thinkpad L13 Gen 2",
+      "price": 4950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Core i5 1135G7 \nRam 8 GB \nSSD 256 GB \nIntel iris Xe graphic\nDisplay 13.3 inch HD \nKeyboard backlight",
+      "images": [
+        "assets/uploads/laptop-p1795943106012-1-1795943108423-yz02.jpg",
+        "assets/uploads/laptop-p1795943106012-2-1795943110229-ppzj.jpg",
+        "assets/uploads/laptop-p1795943106012-3-1795943112307-kh18.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1795943106012-1-1795943108423-yz02.jpg"
+    },
     {
       "id": "p1795776051287",
       "brand": "HP",
