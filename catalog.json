@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T09:05:14.216Z",
+  "updatedAt": "2026-11-29T09:07:31.150Z",
   "products": [
+    {
+      "id": "p1795943242391",
+      "brand": "HP",
+      "name": "14s-CF0070TX",
+      "price": 2950000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "Core i3-7020u\nRam 4 GB \nSSD 256 GB \nAmd Radeon R7 M440 2GB\nDisplay 14 inch HD",
+      "images": [
+        "assets/uploads/laptop-p1795943242391-1-1795943245142-v44c.jpg",
+        "assets/uploads/laptop-p1795943242391-2-1795943247542-83gz.jpg",
+        "assets/uploads/laptop-p1795943242391-3-1795943249100-sovc.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1795943242391-1-1795943245142-v44c.jpg"
+    },
     {
       "id": "p1795943106012",
       "brand": "LENOVO",
