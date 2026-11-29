@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T09:11:47.840Z",
+  "updatedAt": "2026-11-29T09:14:31.465Z",
   "products": [
+    {
+      "id": "p1795943650566",
+      "brand": "LENOVO",
+      "name": "Thinkpad t470s",
+      "price": 3950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Core i5 7300u\nRam 8 GB\nSSD 256 GB \nIntel HD graphic\nDisplay 14 inch fhd \nKeyboard backlight",
+      "images": [
+        "assets/uploads/laptop-p1795943650566-1-1795943655816-v9cr.jpg",
+        "assets/uploads/laptop-p1795943650566-2-1795943668141-klx8.jpg",
+        "assets/uploads/laptop-p1795943650566-3-1795943669462-843g.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1795943650566-1-1795943655816-v9cr.jpg"
+    },
     {
       "id": "p1795943498462",
       "brand": "LENOVO",
