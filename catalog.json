@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-11-29T08:53:20.130Z",
+  "updatedAt": "2026-11-29T08:54:29.077Z",
   "products": [
-    {
-      "id": "p1795942390471",
-      "brand": "DELL",
-      "name": "LATITUDE 7320",
-      "price": 6950000,
-      "discount": 0,
-      "category": "Kuliah",
-      "badge": "",
-      "specs": "SPESIFIKASI : \n💠 PROCESSOR Core I7-1185G7 (8 CPUs) ~ 1.8GHz\n💠 RAM DDR4 16 GB\n💠 SSD NVME 256 GB\n💠 VGA INTEL IRIS Xe GRAPHIC \n💠 Display 13,3 inch FHD (1920 x 1080)\n💠 Warna Hitam\n💠 Bisa 180°\n💠 Keyboard Backlight\n💠 Bateray aman,  awet 3 jam lebih\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit, Tas & Charger\n💠 Kondisi (Fisik standar, baterai awet, layar fhd bening, sound jernih, semua port normal)",
-      "images": [
-        "assets/uploads/laptop-p1795942390471-1-1795942393279-kj1f.jpg",
-        "assets/uploads/laptop-p1795942390471-2-1795942395600-imq1.jpg",
-        "assets/uploads/laptop-p1795942390471-3-1795942397894-w54m.jpg"
-      ],
-      "image": "assets/uploads/laptop-p1795942390471-1-1795942393279-kj1f.jpg"
-    },
     {
       "id": "p1795776051287",
       "brand": "HP",
