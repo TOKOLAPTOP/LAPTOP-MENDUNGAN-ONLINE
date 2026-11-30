@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T06:01:10.624Z",
+  "updatedAt": "2026-11-30T06:17:07.563Z",
   "products": [
+    {
+      "id": "p1796019417705",
+      "brand": "DELL",
+      "name": "LATITUDE 5310",
+      "price": 4450000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n 💠 PROCESSOR CORE I5-10310U (8 CPUs) ~ 2.2GHz\n💠 RAM DDR4 16 GB \n💠 SSD NVMe 128 GB\n💠 VGA INTEL UHD GRAPHIC \n💠 Display 13,3 inch HD (1366 x 768)\n💠 Warna Silver\n💠 Keyboard Backlight \n💠 Bisa 180°\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charger",
+      "images": [
+        "assets/uploads/laptop-p1796019417705-1-1796019420624-kfen.jpg",
+        "assets/uploads/laptop-p1796019417705-2-1796019423088-z226.jpg",
+        "assets/uploads/laptop-p1796019417705-3-1796019425345-n9us.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796019417705-1-1796019420624-kfen.jpg"
+    },
     {
       "id": "p1796018459965",
       "brand": "ASUS",
