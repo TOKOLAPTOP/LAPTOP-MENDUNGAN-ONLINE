@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T06:17:07.563Z",
+  "updatedAt": "2026-12-02T04:48:56.867Z",
   "products": [
+    {
+      "id": "p1796186926884",
+      "brand": "ACER",
+      "name": "ASPIRE A314-21",
+      "price": 2250000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR AMD A4-9120e (2 CPUs) ~ 1.5GHz\n💠 RAM DDR4 4 GB\n💠 HDD 500 GB\n💠 VGA AMD RADEON\n💠 Display 14 inch HD (1366 x 768)\n💠 Warna Merah\n💠 Bateray aman,  awet 2 jam lebih\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit, Tas & Charger\n💠 Kondisi (Fisik standar, baterai awet, layar hd bening, sound jernih, semua port normal)",
+      "images": [
+        "assets/uploads/laptop-p1796186926884-1-1796186929820-drud.jpg",
+        "assets/uploads/laptop-p1796186926884-2-1796186932246-k280.jpg",
+        "assets/uploads/laptop-p1796186926884-3-1796186934500-w700.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796186926884-1-1796186929820-drud.jpg"
+    },
     {
       "id": "p1796019417705",
       "brand": "DELL",
