@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T04:58:09.333Z",
+  "updatedAt": "2026-12-04T03:33:27.875Z",
   "products": [
+    {
+      "id": "p1796355199597",
+      "brand": "DELL",
+      "name": "LATITUDE 5420- I7",
+      "price": 8950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Intel® Core™ i7-1185G7 / 16GB DDR4 / 256GB SSD / Layar 14\" FHD LCD / Windows 11 Pro / 2 Port USB 3.1 / 2 Port USB 3.1 type C /HDMI  / ,Port LAN/ grey",
+      "images": [
+        "assets/uploads/laptop-p1796355199597-1-1796355202548-eyhc.jpg",
+        "assets/uploads/laptop-p1796355199597-2-1796355205088-8l0c.jpg",
+        "assets/uploads/laptop-p1796355199597-3-1796355206524-e9m1.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796355199597-1-1796355202548-eyhc.jpg"
+    },
     {
       "id": "p1796187331738",
       "brand": "ACER",
