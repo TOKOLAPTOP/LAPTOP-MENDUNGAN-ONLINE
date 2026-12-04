@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-04T03:35:48.214Z",
+  "updatedAt": "2026-12-04T03:45:21.922Z",
   "products": [
+    {
+      "id": "p1796355914058",
+      "brand": "LENOVO",
+      "name": "Thinkpad X1 Carbon 9th",
+      "price": 8950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Intel®️ Core™️ i5-1135G7/ 16GB LPDDR4X / 512 GB SSD NVME / Layar 14\" WUXGA IPS/ Windows 11 Home Single Language /Keyboard backlite / BT / Webcam / 2 Port USB 3.1 / 2 Port USB-C / HDMI / Black",
+      "images": [
+        "assets/uploads/laptop-p1796355914058-1-1796355916068-3n1h.jpg",
+        "assets/uploads/laptop-p1796355914058-2-1796355917961-ep8n.jpg",
+        "assets/uploads/laptop-p1796355914058-3-1796355920100-961x.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796355914058-1-1796355916068-3n1h.jpg"
+    },
     {
       "id": "p1796355199597",
       "brand": "DELL",
