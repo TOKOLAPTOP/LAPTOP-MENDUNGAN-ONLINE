@@ -537,29 +537,18 @@ button,a,select,input{-webkit-tap-highlight-color:transparent;touch-action:manip
 <div class="modal-backdrop" id="adminModal"><div class="modal"><div class="modal-head"><h3>Panel admin toko</h3><button class="xbtn" data-close="adminModal">×</button></div>
 <div style="background:linear-gradient(135deg,#eef3ff,#e6fbf3);border:1.5px solid #b9cdfc;border-radius:15px;padding:15px 16px;margin-bottom:18px">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-    <div>
-      <strong style="font-size:13.5px;color:#10182c;display:block">🌐 Terbitkan ke Website (Update Semua Pembeli)</strong>
-      <span class="hint" id="syncStatusText">Hubungkan Token GitHub sekali saja agar semua editan langsung tampil di HP seluruh pembeli.</span>
+    <div style="min-width:220px;flex:1">
+      <strong style="font-size:13.5px;color:#10182c;display:block">📊 Katalog produk dikelola di Google Sheets</strong>
+      <span class="hint" id="syncStatusText">Memuat data katalog…</span>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <button type="button" class="btn smallbtn" id="pullFromLiveBtn" style="background:#fff;color:#3152df;border:1px solid #b9cdfc" title="Ambil data terbaru dari server GitHub">↻ Muat dari Server</button>
-      <button type="button" class="btn smallbtn" id="publishToGithubBtn" style="background:#12845d">🚀 Terbitkan ke Website</button>
+      <button type="button" class="btn smallbtn" id="pullFromLiveBtn" style="background:#fff;color:#3152df;border:1px solid #b9cdfc" title="Muat katalog terbaru dari Google Sheets">↻ Muat dari Sheet</button>
+      <button type="button" class="btn smallbtn" id="publishToGithubBtn" style="background:#12845d">✎ Buka Google Sheet</button>
     </div>
   </div>
-  <details id="ghSetupDetails" style="margin-top:10px">
-    <summary style="cursor:pointer;font-size:12px;font-weight:700;color:#3152df">🔑 Pengaturan Koneksi GitHub (klik untuk buka/tutup)</summary>
-    <div style="margin-top:10px;padding-top:10px;border-top:1px dashed #c5d4f7">
-      <div class="form-grid">
-        <div class="field"><label>Repository GitHub</label><input id="ghRepoInput" value="TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE" placeholder="TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE"></div>
-        <div class="field"><label>GitHub Personal Access Token (disimpan di browser ini saja)</label><input id="ghTokenInput" type="password" placeholder="ghp_... atau github_pat_..."></div>
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
-        <button type="button" class="btn smallbtn" id="saveGhConfigBtn">Simpan Token & Tes Koneksi</button>
-        <a href="https://github.com/settings/tokens/new?scopes=repo&description=Admin+Laptop+Mendungan" target="_blank" rel="noopener" style="font-size:11.5px;font-weight:700;color:#3152df">Buat Token GitHub Baru ↗</a>
-      </div>
-      <p class="hint" style="margin:8px 0 0">Cara buat token: klik <b>Buat Token GitHub Baru ↗</b> → pilih Expiration <i>No expiration</i> → pastikan kotak <b>repo</b> tercentang → klik <b>Generate token</b> → salin kodenya ke kolom di atas. Token aman karena hanya disimpan di browser Anda, tidak pernah ikut ter-upload ke publik.</p>
-    </div>
-  </details>
+  <p class="hint" style="margin:10px 0 0">Tambah/edit/hapus produk langsung di Sheet. Untuk foto baru: unggah ke folder Drive foto produk, bagikan file sebagai <b>Viewer dengan link</b>, lalu tempel tautan foto ke kolom URL di Sheet. Setelah perubahan tersimpan, tekan <b>Muat dari Sheet</b>.</p>
+</div>
+<details id="ghSetupDetails" style="display:none"><input id="ghRepoInput"><input id="ghTokenInput"><button type="button" id="saveGhConfigBtn">Legacy hidden</button></details>
 </div><div class="admin-toolbar"><span class="hint" id="productCount"></span><button class="btn smallbtn" id="addProduct">＋ Tambah laptop</button></div><div class="admin-list" id="adminList"></div><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><div class="admin-toolbar"><div><strong style="font-size:14px">Sponsor / listing UMKM</strong><div class="hint">Tambah, edit, atau hapus tampilan UMKM.</div></div><button class="btn smallbtn" id="addSponsor">＋ Tambah UMKM</button></div><div class="admin-list" id="sponsorAdminList"></div><hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><div class="modal-head"><h3 style="font-size:15px">Pengaturan toko</h3></div><div class="form-grid"><div class="field"><label>Nomor WhatsApp CS 1 (kode negara, tanpa +)</label><input id="settingsPhone" inputmode="numeric" placeholder="Contoh: 6281234567890"></div><div class="field"><label>Nomor WhatsApp CS 2 (opsional)</label><input id="settingsPhone2" inputmode="numeric" placeholder="Contoh: 6281234567891"></div><div class="field"><label>Telegram admin (username tanpa @ atau nomor internasional)</label><input id="settingsTelegram" placeholder="Contoh: adminLaptop atau 6281234567890"></div><div class="field"><label>PIN admin baru</label><input id="settingsPin" type="password" placeholder="Kosongkan jika tidak diubah"></div></div><hr style="border:0;border-top:1px solid var(--line);margin:8px 0 16px"><div class="modal-head"><h3 style="font-size:15px">Tarif Kurir COD per Jarak (acuan Maxim Bike)</h3></div><div class="field"><label>Titik awal kurir untuk rute Google Maps</label><input id="courierOrigin" placeholder="Masukkan alamat titik berangkat kurir"></div><p class="hint">Jarak dimasukkan pelanggan dari rute Google Maps. Acuan harga publik yang ditemukan: dalam kota Rp8.000 termasuk 3,05 km + Rp2.100/km; antarkota Rp8.000 termasuk 2 km + Rp3.000/km. Tarif Maxim berbeda per wilayah dan dapat berubah; angka di bawah adalah setelan kurir toko, silakan sesuaikan. Lihat <a href="https://kumparan.com/jendela-dunia/tarif-maxim-per-km-terbaru-yang-wajib-diketahui-penumpang-21aXL6YNpjF" target="_blank" rel="noopener">referensi tarif</a>.</p><div class="form-grid"><div class="field"><label>Dalam kota · biaya dasar (Rp)</label><input id="tariffLocalBase" type="number" min="0" step="500"></div><div class="field"><label>Dalam kota · sudah termasuk (km)</label><input id="tariffLocalKm" type="number" min="0" step="0.05"></div><div class="field"><label>Dalam kota · per km tambahan (Rp)</label><input id="tariffLocalPerKm" type="number" min="0" step="100"></div><div class="field"><label>Antarkota · biaya dasar (Rp)</label><input id="tariffInterBase" type="number" min="0" step="500"></div><div class="field"><label>Antarkota · sudah termasuk (km)</label><input id="tariffInterKm" type="number" min="0" step="0.1"></div><div class="field"><label>Antarkota · per km tambahan (Rp)</label><input id="tariffInterPerKm" type="number" min="0" step="100"></div></div><p class="hint"><b>Klasifikasi rute per wilayah</b> (sesuaikan berdasarkan titik awal kurir).</p><div class="form-grid"><div class="field"><label>Surakarta</label><select id="typeSurakarta"><option value="local">Dalam kota</option><option value="intercity">Antarkota</option></select></div><div class="field"><label>Sukoharjo</label><select id="typeSukoharjo"><option value="local">Dalam kota</option><option value="intercity">Antarkota</option></select></div><div class="field"><label>Karanganyar</label><select id="typeKaranganyar"><option value="local">Dalam kota</option><option value="intercity" selected>Antarkota</option></select></div><div class="field"><label>Boyolali</label><select id="typeBoyolali"><option value="local">Dalam kota</option><option value="intercity" selected>Antarkota</option></select></div><div class="field"><label>Sragen</label><select id="typeSragen"><option value="local">Dalam kota</option><option value="intercity" selected>Antarkota</option></select></div><div class="field"><label>Wonogiri</label><select id="typeWonogiri"><option value="local">Dalam kota</option><option value="intercity" selected>Antarkota</option></select></div><div class="field"><label>Klaten</label><select id="typeKlaten"><option value="local">Dalam kota</option><option value="intercity" selected>Antarkota</option></select></div></div><div class="field"><label>Logo toko (URL atau unggah gambar)</label><input id="settingsLogo" type="url" placeholder="https://..."><input id="settingsLogoUpload" type="file" accept="image/*" style="margin-top:8px;font-size:12px"><p class="hint" id="logoHint">Pilih logo berbentuk kotak; tampil di header toko.</p></div><div class="field"><label>Pesan pembuka WhatsApp</label><input id="settingsMessage" placeholder="Halo, saya tertarik dengan laptop..."></div><p class="hint upload-hint">Data tersimpan di browser/perangkat ini (localStorage). Atur nomor WA CS 1/CS 2 dan username Telegram agar tombol kontak berfungsi. Logo unggahan juga tersimpan di browser ini; untuk sinkronisasi perangkat berbeda diperlukan backend.</p><div class="form-actions"><button class="btn" id="saveSettings">💾 Simpan &amp; Terbitkan Pengaturan</button></div></div></div>
 <div class="modal-backdrop" id="productModal"><div class="modal"><div class="modal-head"><h3 id="productModalTitle">Tambah laptop</h3><button class="xbtn" data-close="productModal">×</button></div><input id="editId" type="hidden"><div class="form-grid"><div class="field"><label>Merek</label><input id="pBrand" placeholder="Contoh: Lenovo"></div><div class="field"><label>Nama / seri laptop</label><input id="pName" placeholder="Contoh: ThinkPad X1 Carbon"></div></div><div class="form-grid"><div class="field"><label>Harga (rupiah)</label><input id="pPrice" type="number" min="0" placeholder="6500000"></div><div class="field"><label>Diskon (%)</label><input id="pDiscount" type="number" min="0" max="90" placeholder="0"></div></div><div class="form-grid"><div class="field"><label>Kategori</label><select id="pCategory"><option>Kuliah</option><option>Gaming</option><option>Desain</option></select></div><div class="field"><label>Label produk (opsional)</label><input id="pBadge" placeholder="Contoh: Pilihan admin"></div></div><div class="field"><label>Spesifikasi (pisahkan dengan koma)</label><textarea id="pSpecs" placeholder="Core i5 Gen 11, RAM 16GB, SSD 512GB"></textarea></div><div class="field"><label>Foto laptop — hingga 3 foto (upload atau tempel link)</label><div id="pPhotoPreview" style="display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 8px"></div><textarea id="pImageLinks" rows="3" placeholder="Tempel di sini — bisa 3 link sekaligus (pisahkan spasi / enter / baris baru):&#10;https://raw.githubusercontent.com/.../foto1.jpg https://raw.githubusercontent.com/.../foto2.jpg https://raw.githubusercontent.com/.../foto3.jpg&#10;&#10;ATAU 1 link FOLDER GitHub (otomatis ambil sampai 3 foto di dalamnya):&#10;https://github.com/TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE/tree/main/assets/uploads" style="width:100%;margin-top:4px;font-size:12px"></textarea><div style="display:flex;gap:8px;margin-top:6px"><button type="button" class="btn" id="addPhotoLinksBtn" style="flex:none;padding:9px 14px;font-size:12px">🔗 Tambah dari link (bisa 3 sekaligus)</button><span style="font-size:11px;color:#697386;align-self:center">Link harus diawali <b>https://</b></span></div><input id="pImage" type="hidden"><input id="pUpload" type="file" accept="image/*" multiple style="margin-top:10px;font-size:12px"><p class="hint" id="pImageHint"><b>Tidak perlu bikin folder atau link</b> — cukup tombol pilih foto di bawah (bisa pilih 3 sekaligus dari galeri). Kotak link di atas hanya <b>opsional</b>, untuk memakai foto yang SUDAH ada di repo.</p><details style="margin-top:8px;font-size:11.5px;color:#55607a"><summary style="cursor:pointer;font-weight:800;color:#3f4a63">ℹ️ Di mana salin link gambar gratis?</summary><div style="line-height:1.75;margin-top:6px"><b>Cara tercepat (1 link = 3 foto):</b> simpan foto satu laptop dalam <b>satu folder</b> di repo, misal <code>assets/uploads/laptop-l380/</code> berisi <code>1.jpg 2.jpg 3.jpg</code>. Lalu tempel link foldernya:<br><code>https://github.com/TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE/tree/main/assets/uploads/laptop-l380</code><br>→ klik <b>🔗 Tambah dari link</b>, ketiga foto otomatis terpasang urut.<br><br><b>Alternatif:</b> tempel 3 link file sekaligus (pisah spasi/enter) — juga otomatis jadi 3 foto.<br><b>1) GitHub</b> — buka file → tombol <b>Raw</b> → salin URL.<br><b>2) Cloudinary</b> (gratis) — <code>res.cloudinary.com/...</code> &nbsp;<b>3) ImgBB/Postimages</b> — salin <b>Direct link</b> (<code>i.ibb.co/...</code>).<br><b>❌ Google Drive / Shopee / Tokopedia / IG / FB</b> tidak bisa dipakai (bukan gambar langsung).<br><b>Foto besar?</b> Perkecil di <code>squoosh.app</code> atau <code>tinypng.com</code> dulu.</div></details></div><div class="form-actions"><button class="btn secondary" data-close="productModal">Batal</button><button class="btn" id="saveProduct">Simpan produk</button></div></div></div>
 <div class="modal-backdrop" id="contactChooser"><div class="cs-bubble-box" role="dialog" aria-label="Pilih CS WhatsApp"><a class="cs-bubble-pill" id="cs1Link" href="#" target="_blank" rel="noopener"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.93.56 3.73 1.53 5.25L2 22l5.01-1.62a9.84 9.84 0 0 0 5.03 1.37h.01c5.46 0 9.91-4.45 9.91-9.91A9.91 9.91 0 0 0 12.04 2Z"/></svg> CS 1</a><a class="cs-bubble-pill" id="cs2Link" href="#" target="_blank" rel="noopener"><svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.93.56 3.73 1.53 5.25L2 22l5.01-1.62a9.84 9.84 0 0 0 5.03 1.37h.01c5.46 0 9.91-4.45 9.91-9.91A9.91 9.91 0 0 0 12.04 2Z"/></svg> CS 2</a><button type="button" class="cs-bubble-close" data-close="contactChooser" aria-label="Tutup">×</button></div></div>
@@ -879,22 +868,24 @@ document.getElementById('saveSettings').onclick=async()=>{
   }
 };document.getElementById('usePhoneLocation').onclick=usePhoneLocation;document.getElementById('deliveryAddress').addEventListener('input',()=>{customerMapUrl='';document.getElementById('deliveryMapLink').style.display='none'});document.getElementById('checkDelivery').onclick=checkDeliveryFee;updateCourierOriginText();document.getElementById('year').textContent=new Date().getFullYear();renderProducts();renderSponsors();updateLinks();
 
+const SHEET_CATALOG_API_URL='https://script.google.com/macros/s/AKfycbx-iUggNn5dtO7uVjP5uxSDMtmOVEL6cnx8Rgad1jPmr6IJccpS2XgrWGKDaLw-tSHL/exec';
+const GOOGLE_SHEET_URL='https://docs.google.com/spreadsheets/d/1tZc3hcyBMOF44sX3JDUPveCvEDixtpSkZ7-wGDPyCVE/edit';
+let catalogLoadedFromSheet=false;
+function driveImageUrl(value){
+  let url=String(value||'').trim();
+  let m=url.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([A-Za-z0-9_-]+)/);
+  if(m)return 'https://drive.google.com/uc?export=view&id='+m[1];
+  return url;
+}
 function getGhConfig(){return {repo:(localStorage.getItem('lmo_gh_repo')||'TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE').trim(),token:(localStorage.getItem('lmo_gh_token')||'').trim()}}
 function updateSyncBanner(){
-  let el=document.getElementById('syncStatusText'),btn=document.getElementById('publishToGithubBtn'),det=document.getElementById('ghSetupDetails');
-  if(!el||!btn)return;
-  let {repo,token}=getGhConfig();
-  let rIn=document.getElementById('ghRepoInput'),tIn=document.getElementById('ghTokenInput');
-  if(rIn&&!rIn.value)rIn.value=repo;
-  if(tIn&&token&&!tIn.value)tIn.value=token;
-  if(!token){
-    el.innerHTML='<b style="color:#c54b3e">Token GitHub belum diisi.</b> Buka <i>Pengaturan Koneksi GitHub</i> di bawah untuk menghubungkan.';
-    if(det)det.open=true;
-  }else if(hasUnpublishedChanges){
-    el.innerHTML='<b style="color:#d96b18">● Ada perubahan yang belum diterbitkan!</b> Klik tombol hijau <b>🚀 Terbitkan ke Website</b> agar langsung dilihat semua pembeli.';
-  }else{
-    el.innerHTML='<b style="color:#12845d">✓ Terhubung ke GitHub ('+esc(repo)+').</b> Semua perubahan sudah sinkron dengan website publik.';
-  }
+  let el=document.getElementById('syncStatusText');
+  let btn=document.getElementById('publishToGithubBtn');
+  if(el)el.innerHTML=catalogLoadedFromSheet
+    ? '<b style=\"color:#12845d\">✓ Katalog tersambung ke Google Sheets.</b> Edit produk di Sheet, lalu muat ulang katalog.'
+    : '<b style=\"color:#c54b3e\">Katalog Sheet belum berhasil dimuat.</b> Coba tekan “Muat dari Sheet”.';
+  if(btn){btn.textContent='✎ Buka Google Sheet';btn.disabled=false}
+  let det=document.getElementById('ghSetupDetails');if(det)det.open=false;
 }
 function base64ToUtf8(b64){
   let clean=String(b64||'').replace(/\s+/g,''),bin=atob(clean),bytes=new Uint8Array(bin.length);
@@ -924,36 +915,25 @@ function applyRemoteCatalog(data,forceOverwrite=false){
   return true;
 }
 async function loadLiveCatalog(forceOverwrite=false){
-  let {repo,token}=getGhConfig();
-  // 1) For Admin/Owner devices with a GitHub Token: read directly from GitHub Contents API (100% real-time, zero CDN cache delay!)
-  if(token){
-    try{
-      let apiRes=await fetch('https://api.github.com/repos/'+repo+'/contents/catalog.json?_t='+Date.now(),{
-        cache:'no-store',
-        headers:{'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json'}
-      });
-      if(apiRes.ok){
-        let fileObj=await apiRes.json();
-        if(fileObj&&fileObj.content){
-          let data=JSON.parse(base64ToUtf8(fileObj.content));
-          return applyRemoteCatalog(data,forceOverwrite);
-        }
-      }
-    }catch(e){}
-  }
-  // 2) For Public Visitors (or fallback): fetch both domain & GitHub raw, pick whichever has the newest updatedAt!
   try{
-    let candidates=await Promise.allSettled([
-      fetch('catalog.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null),
-      fetch('https://raw.githubusercontent.com/'+repo+'/main/catalog.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null)
-    ]);
-    let valid=candidates.map(c=>c.status==='fulfilled'?c.value:null).filter(Boolean);
-    if(valid.length){
-      valid.sort((a,b)=>(Date.parse(b.updatedAt||0)||0)-(Date.parse(a.updatedAt||0)||0));
-      return applyRemoteCatalog(valid[0],forceOverwrite);
-    }
-  }catch(e){}
-  return false;
+    let response=await fetch(SHEET_CATALOG_API_URL+'?t='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    let data=await response.json();
+    if(!data||!Array.isArray(data.products))throw new Error('Respons Sheet tidak berisi daftar produk.');
+    data.products=data.products.map(p=>{
+      let imgs=(Array.isArray(p.images)&&p.images.length?p.images:[p.image].filter(Boolean)).map(driveImageUrl).filter(Boolean);
+      return {...p,images:imgs,image:driveImageUrl(p.image||imgs[0]||'')};
+    });
+    let ok=applyRemoteCatalog(data,forceOverwrite);
+    catalogLoadedFromSheet=ok;
+    updateSyncBanner();
+    return ok;
+  }catch(error){
+    catalogLoadedFromSheet=false;
+    updateSyncBanner();
+    console.warn('Gagal memuat katalog Google Sheets:',error);
+    return false;
+  }
 }
 async function ghApi(path,options={}){
   let {repo,token}=getGhConfig();
@@ -1112,14 +1092,27 @@ document.getElementById('saveGhConfigBtn').onclick=async()=>{
   }
 };
 document.getElementById('publishToGithubBtn').onclick=publishCatalogToGithub;
+function openGoogleCatalog(){window.open(GOOGLE_SHEET_URL,'_blank','noopener')}
+document.getElementById('publishToGithubBtn').onclick=openGoogleCatalog;
 document.getElementById('pullFromLiveBtn').onclick=async()=>{
-  if(hasUnpublishedChanges&&!confirm('Ambil data dari server GitHub dan timpa perubahan lokal yang belum diterbitkan?'))return;
   let ok=await loadLiveCatalog(true);
-  toast(ok?'Data terbaru dari server berhasil dimuat!':'Belum ada file catalog.json di server (klik Terbitkan ke Website dulu).');
+  toast(ok?'Katalog terbaru berhasil dimuat dari Google Sheets.':'Belum bisa memuat Sheet. Periksa endpoint Apps Script dan koneksi internet.');
 };
+document.getElementById('addProduct').textContent='＋ Kelola katalog di Sheet';
+document.getElementById('addProduct').onclick=openGoogleCatalog;
+window.editProduct=openGoogleCatalog;
+window.deleteProduct=openGoogleCatalog;
+document.getElementById('saveProduct').onclick=openGoogleCatalog;
 const _origRenderAdmin=renderAdmin;
-renderAdmin=function(){_origRenderAdmin();updateSyncBanner()};
-loadLiveCatalog(false);
+renderAdmin=function(){
+  _origRenderAdmin();updateSyncBanner();
+  document.querySelectorAll('#adminList .admin-row').forEach(row=>{
+    let buttons=row.querySelectorAll('button');
+    if(buttons[0]){let edit=buttons[0].cloneNode(true);edit.removeAttribute('onclick');edit.textContent='Edit di Sheet';edit.onclick=openGoogleCatalog;buttons[0].replaceWith(edit)}
+    if(buttons[1])buttons[1].style.display='none';
+  });
+};
+loadLiveCatalog(true);
 
 // === Cross-Platform Native App (PWA + Touch Gestures + Back Button) ===
 if('serviceWorker' in navigator){
