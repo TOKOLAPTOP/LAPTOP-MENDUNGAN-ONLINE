@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panduan Visual Pasang v12 — Laptop Mendungan Online</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f6fb;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#10182c;-webkit-text-size-adjust:100%}
+  .wrap{max-width:820px;margin:0 auto;padding:22px 16px 70px}
+  .head{background:linear-gradient(135deg,#ee4d2d,#b8300f);border-radius:22px;padding:26px 22px;color:#fff;box-shadow:0 16px 34px #ee4d2d33}
+  .head .tag{display:inline-block;background:#ffffff2e;border:1px solid #ffffff5c;padding:6px 13px;border-radius:99px;font-size:11.5px;font-weight:800;letter-spacing:.4px}
+  .head h1{margin:12px 0 6px;font-size:26px;line-height:1.25;letter-spacing:-.6px}
+  .head p{margin:0;font-size:14px;line-height:1.65;color:#ffe9e2}
+  .big{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  .pill{background:#ffffff;color:#b8300f;font-weight:900;font-size:13px;padding:9px 15px;border-radius:99px}
+  .pill.ghost{background:#ffffff26;color:#fff;border:1px solid #ffffff55}
+
+  .step{background:#fff;border:1px solid #e6eaf3;border-radius:20px;margin-top:16px;overflow:hidden;box-shadow:0 8px 22px #10182c08}
+  .step-head{display:flex;gap:12px;align-items:center;padding:16px 18px;border-bottom:1px solid #eef1f7}
+  .num{flex:none;width:38px;height:38px;border-radius:12px;background:#ee4d2d;color:#fff;display:grid;place-items:center;font-weight:900;font-size:17px}
+  .step-head h2{margin:0;font-size:16.5px;letter-spacing:-.3px}
+  .step-head small{display:block;color:#697386;font-weight:600;font-size:12px;margin-top:2px}
+  .step-body{padding:16px 18px 20px}
+  .step-body p{margin:0 0 10px;font-size:14px;line-height:1.75;color:#3d475c}
+  .step-body b{color:#10182c}
+  .shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #e2e7f1;background:#fff}
+  .cap{font-size:11.5px;color:#7b8498;text-align:center;margin:8px 0 0}
+  .ok{background:#eafaf1;border-left:4px solid #12a06a;padding:11px 13px;border-radius:10px;font-size:13px;line-height:1.6;color:#136346;margin-top:12px}
+  .warn{background:#fff6e6;border-left:4px solid #f0a020;padding:11px 13px;border-radius:10px;font-size:13px;line-height:1.6;color:#7a4c05;margin-top:12px}
+  .linkbox{background:#f2f5fb;border:1px dashed #c7d2e6;border-radius:10px;padding:11px 13px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#243044;word-break:break-all;margin:8px 0}
+  ul{margin:8px 0 0;padding-left:20px}
+  li{font-size:13.5px;line-height:1.8;color:#3d475c;margin-bottom:2px}
+  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.5px}
+  th,td{border:1px solid #e6eaf3;padding:9px 10px;text-align:left;vertical-align:top}
+  th{background:#f5f7fc;font-size:12px;color:#4a5570}
+  .foot{text-align:center;color:#8a93a6;font-size:11.5px;margin-top:26px;line-height:1.7}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:560px){.two{grid-template-columns:1fr}}
+  .filecard{border:1px solid #e6eaf3;border-radius:12px;padding:12px;display:flex;gap:10px;align-items:center;background:#fbfcfe}
+  .fileicon{width:34px;height:34px;border-radius:9px;background:#e9edf6;display:grid;place-items:center;font-size:14px;font-weight:900;color:#41506b;flex:none}
+  .filecard b{display:block;font-size:13px}
+  .filecard span{font-size:11px;color:#77809a}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <span class="tag">PANDUAN VISUAL · 3 MENIT</span>
+    <h1>Pasang v12 — cuma upload 2 file</h1>
+    <p>Tidak ada setting, tidak ada kode, tidak perlu bikin folder. Ikuti gambar di bawah urut nomor 1 → 5.</p>
+    <div class="big">
+      <span class="pill">📄 index.html</span>
+      <span class="pill">⚙️ sw.js</span>
+      <span class="pill ghost">⏱ ±1 menit kerja + 1 menit tunggu</span>
+    </div>
+  </div>
+
+  <!-- 0 -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">1</div>
+      <h2>Ambil 2 file dari chat ini<small>dua file ini saja yang berubah</small></h2>
+    </div>
+    <div class="step-body">
+      <div class="two">
+        <div class="filecard"><div class="fileicon">HT</div><div><b>index.html</b><span>tampilan + panel admin</span></div></div>
+        <div class="filecard"><div class="fileicon">JS</div><div><b>sw.js</b><span>penyegar otomatis (cache)</span></div></div>
+      </div>
+      <p style="margin-top:12px">Di daftar file workspace, ketuk <b>index.html</b> lalu ketuk <b>Download</b>. Ulangi untuk <b>sw.js</b>. Simpan keduanya di folder <b>Download</b> HP/laptop — biar gampang dicari di langkah 3.</p>
+      <div class="warn">Jangan disentuh: <b>catalog.json</b>, folder <b>assets/</b>, atau foto apa pun. Kalau ter-upload ulang, data laptop & foto bisa tertimpa.</div>
+    </div>
+  </div>
+
+  <!-- 1 -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">2</div>
+      <h2>Buka repo di GitHub<small>halaman ini yang dipakai</small></h2>
+    </div>
+    <div class="step-body">
+      <p>Buka link ini di browser (boleh HP, boleh laptop):</p>
+      <div class="linkbox">https://github.com/TOKOLAPTOP/LAPTOP-MENDUNGAN-ONLINE</div>
+      <p>Pastikan yang tampil adalah daftar file repo (ada <b>index.html</b>). Lalu ketuk tombol <b>Add file ▾</b> di kanan atas.</p>
+
+      <svg class="shot" viewBox="0 0 800 300" role="img" aria-label="Tampilan repo GitHub dengan tombol Add file">
+        <rect width="800" height="300" fill="#ffffff"/>
+        <rect x="0" y="0" width="800" height="46" fill="#24292f"/>
+        <circle cx="26" cy="23" r="9" fill="#fff"/>
+        <text x="46" y="28" font-family="sans-serif" font-size="13" fill="#fff" font-weight="700">GitHub</text>
+        <rect x="150" y="12" width="300" height="22" rx="11" fill="#3a4149"/>
+        <text x="164" y="27" font-family="sans-serif" font-size="10.5" fill="#c9d1d9">TOKOLAPTOP / LAPTOP-MENDUNGAN-ONLINE</text>
+
+        <line x1="0" y1="105" x2="800" y2="105" stroke="#e7ebf1"/>
+        <text x="24" y="82" font-family="sans-serif" font-size="15" font-weight="700" fill="#0d1117">TOKOLAPTOP / LAPTOP-MENDUNGAN-ONLINE</text>
+        <text x="24" y="97" font-family="sans-serif" font-size="10.5" fill="#6b7381">Public · main</text>
+
+        <!-- Add file button -->
+        <rect x="560" y="62" width="108" height="32" rx="7" fill="#1f883d"/>
+        <text x="576" y="83" font-family="sans-serif" font-size="12" fill="#fff" font-weight="700">Add file  ▾</text>
+        <!-- arrow + callout -->
+        <path d="M614 100 L614 128" stroke="#ee4d2d" stroke-width="3"/>
+        <path d="M607 122 L614 132 L621 122" fill="#ee4d2d"/>
+        <rect x="470" y="135" width="290" height="52" rx="10" fill="#fff4ef" stroke="#ee4d2d" stroke-width="2"/>
+        <text x="486" y="156" font-family="sans-serif" font-size="12" font-weight="800" fill="#b8300f">Ketuk "Add file" lalu pilih</text>
+        <text x="486" y="174" font-family="sans-serif" font-size="12" font-weight="800" fill="#b8300f">"Upload files"</text>
+
+        <!-- file list -->
+        <rect x="24" y="122" width="420" height="160" rx="10" fill="#fbfcfe" stroke="#e7ebf1"/>
+        <g font-family="sans-serif" font-size="11.5" fill="#39445c">
+          <text x="40" y="146">📁 assets</text>
+          <text x="40" y="170">📄 catalog.json</text>
+          <text x="40" y="194" font-weight="800" fill="#0d1117">📄 index.html</text>
+          <text x="40" y="218">📄 manifest.json</text>
+          <text x="40" y="242">📄 og-banner.jpg</text>
+          <text x="40" y="266">📄 sitemap.xml</text>
+        </g>
+      </svg>
+      <p class="cap">Gambar 1 — letak tombol “Add file”</p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">3</div>
+      <h2>Upload 2 file<small>tarik-lepas atau pilih dari folder Download</small></h2>
+    </div>
+    <div class="step-body">
+      <p>Setelah ketuk <b>Upload files</b>, akan muncul kotak putus-putus. Ketuk kotak itu → pilih <b>index.html</b> dan <b>sw.js</b> sekaligus (tahan salah satu file lalu ketuk yang lain).</p>
+      <p>Kalau tampil dua nama file seperti gambar di bawah → sudah benar. Terakhir ketuk tombol hijau <b>Commit changes</b>.</p>
+
+      <svg class="shot" viewBox="0 0 800 320" role="img" aria-label="Halaman upload GitHub dengan dua file dan tombol commit">
+        <rect width="800" height="320" fill="#ffffff"/>
+        <rect x="0" y="0" width="800" height="44" fill="#24292f"/>
+        <text x="24" y="28" font-family="sans-serif" font-size="12.5" fill="#fff" font-weight="700">Upload files · LAPTOP-MENDUNGAN-ONLINE</text>
+
+        <rect x="24" y="64" width="752" height="150" rx="12" fill="#f6f8fc" stroke="#b9c4d8" stroke-width="2" stroke-dasharray="8 7"/>
+        <text x="240" y="105" font-family="sans-serif" font-size="13" font-weight="800" fill="#3a4459">Tarik file ke sini</text>
+        <text x="240" y="127" font-family="sans-serif" font-size="11.5" fill="#6b7381">atau ketuk untuk memilih dari folder Download</text>
+        <rect x="240" y="142" width="128" height="30" rx="7" fill="#eef1f7" stroke="#c7d2e6"/>
+        <text x="258" y="162" font-family="sans-serif" font-size="11.5" fill="#2f3a50" font-weight="700">choose your files</text>
+
+        <!-- file chips -->
+        <g>
+          <rect x="24" y="230" width="230" height="38" rx="8" fill="#eaf7ee" stroke="#1f883d"/>
+          <text x="38" y="254" font-family="sans-serif" font-size="12" fill="#146b32" font-weight="800">📄 index.html ✓</text>
+          <rect x="266" y="230" width="180" height="38" rx="8" fill="#eaf7ee" stroke="#1f883d"/>
+          <text x="280" y="254" font-family="sans-serif" font-size="12" fill="#146b32" font-weight="800">⚙️ sw.js ✓</text>
+        </g>
+
+        <!-- commit -->
+        <rect x="24" y="282" width="752" height="1" fill="#e7ebf1"/>
+        <rect x="560" y="288" width="216" height="0" fill="none"/>
+        <rect x="560" y="286" width="216" height="0" fill="none"/>
+        <rect x="560" y="284" width="216" height="30" rx="7" fill="#1f883d"/>
+        <text x="600" y="304" font-family="sans-serif" font-size="12" fill="#fff" font-weight="800">Commit changes</text>
+        <path d="M668 318 L668 288" stroke="#ee4d2d" stroke-width="0"/>
+      </svg>
+      <p class="cap">Gambar 2 — dua file sudah masuk → ketuk “Commit changes”</p>
+      <div class="ok">✅ Selesai bagian sulitnya. Tidak ada langkah lain di GitHub.</div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">4</div>
+      <h2>Tunggu 1–2 menit, lalu buka website<small>GitHub butuh waktu menerbitkan</small></h2>
+    </div>
+    <div class="step-body">
+      <p>Buka <b>laptopmedungan.com</b>. Kalau masih tampak versi lama, tutup tabnya lalu buka lagi (atau tekan <b>Ctrl+Shift+R</b> di laptop / muat ulang di HP).</p>
+      <p><b>Tanda v12 sudah aktif:</b></p>
+      <ul>
+        <li>Klik foto laptop di detail → terbuka <b>layar penuh</b>, bisa cubit/zoom</li>
+        <li>Di Admin → Tambah laptop, tertulis <b>“Tidak perlu bikin folder atau link”</b> dan tombol <b>“Tambah dari link (bisa 3 sekaligus)”</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">5</div>
+      <h2>Tes upload 3 foto<small>cukup pakai galeri HP — tanpa link</small></h2>
+    </div>
+    <div class="step-body">
+      <p>Admin → <b>+ Tambah laptop</b> → isi data → di bagian <b>Foto laptop</b> ketuk <b>Choose File / Pilih File</b> → pilih <b>3 foto sekaligus</b>. Akan muncul tiga kotak kecil bernomor.</p>
+
+      <svg class="shot" viewBox="0 0 800 300" role="img" aria-label="Form admin dengan tiga thumbnail foto">
+        <rect width="800" height="300" fill="#ffffff"/>
+        <text x="26" y="38" font-family="sans-serif" font-size="14" font-weight="800" fill="#10182c">Tambah laptop</text>
+        <text x="26" y="66" font-family="sans-serif" font-size="11.5" fill="#5a6377">Foto laptop — hingga 3 foto (upload atau tempel link)</text>
+
+        <!-- previews -->
+        <g>
+          <rect x="26" y="80" width="86" height="74" rx="10" fill="#f0f2f7" stroke="#d5dbe7" stroke-width="1.5"/>
+          <rect x="34" y="88" width="70" height="58" rx="6" fill="#cfd8e6"/>
+          <rect x="32" y="132" width="24" height="16" rx="5" fill="#10182c" opacity=".82"/>
+          <text x="36" y="144" font-family="sans-serif" font-size="9" fill="#fff" font-weight="800">#1</text>
+          <circle cx="100" cy="93" r="9" fill="#c54b3e"/>
+          <text x="96" y="97" font-family="sans-serif" font-size="10" fill="#fff" font-weight="900">×</text>
+
+          <rect x="122" y="80" width="86" height="74" rx="10" fill="#f0f2f7" stroke="#d5dbe7" stroke-width="1.5"/>
+          <rect x="130" y="88" width="70" height="58" rx="6" fill="#d8dfea"/>
+          <rect x="128" y="132" width="24" height="16" rx="5" fill="#10182c" opacity=".82"/>
+          <text x="132" y="144" font-family="sans-serif" font-size="9" fill="#fff" font-weight="800">#2</text>
+          <circle cx="196" cy="93" r="9" fill="#c54b3e"/>
+          <text x="192" y="97" font-family="sans-serif" font-size="10" fill="#fff" font-weight="900">×</text>
+
+          <rect x="218" y="80" width="86" height="74" rx="10" fill="#f0f2f7" stroke="#d5dbe7" stroke-width="1.5"/>
+          <rect x="226" y="88" width="70" height="58" rx="6" fill="#e2e7f0"/>
+          <rect x="224" y="132" width="24" height="16" rx="5" fill="#10182c" opacity=".82"/>
+          <text x="228" y="144" font-family="sans-serif" font-size="9" fill="#fff" font-weight="800">#3</text>
+          <circle cx="292" cy="93" r="9" fill="#c54b3e"/>
+          <text x="288" y="97" font-family="sans-serif" font-size="10" fill="#fff" font-weight="900">×</text>
+        </g>
+
+        <!-- file input -->
+        <rect x="26" y="170" width="420" height="34" rx="8" fill="#fbfcfe" stroke="#c7d2e6"/>
+        <text x="40" y="192" font-family="sans-serif" font-size="11.5" fill="#4a5570">Choose File · 3 files selected</text>
+
+        <!-- callout -->
+        <rect x="470" y="76" width="304" height="128" rx="12" fill="#fff4ef" stroke="#ee4d2d" stroke-width="2"/>
+        <text x="486" y="100" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#b8300f">Kotak “Tempel link gambar”</text>
+        <text x="486" y="120" font-family="sans-serif" font-size="11.5" font-weight="800" fill="#b8300f">BIARKAN KOSONG</text>
+        <text x="486" y="144" font-family="sans-serif" font-size="10.5" fill="#8a4a2c">Itu opsional, untuk memakai foto</text>
+        <text x="486" y="160" font-family="sans-serif" font-size="10.5" fill="#8a4a2c">yang sudah ada di repo.</text>
+        <text x="486" y="184" font-family="sans-serif" font-size="10.5" fill="#8a4a2c">Klik × untuk hapus 1 foto saja.</text>
+
+        <!-- save -->
+        <rect x="26" y="232" width="150" height="38" rx="9" fill="#ee4d2d"/>
+        <text x="52" y="256" font-family="sans-serif" font-size="12" fill="#fff" font-weight="800">Simpan produk</text>
+        <path d="M106 276 L106 246" stroke="#ee4d2d" stroke-width="0"/>
+      </svg>
+      <p class="cap">Gambar 3 — tiga kotak #1 #2 #3 berarti 3 foto siap</p>
+
+      <p style="margin-top:12px">Terakhir ketuk <b>Simpan produk</b>, lalu di panel Admin ketuk <b>🚀 Terbitkan ke Website</b>. Foto otomatis dikompres + dikirim ke repo, dan langsung tampil di katalog.</p>
+      <div class="ok">✅ Selesai. Ulangi langkah 5 ini setiap kali jualan laptop baru — cukup dari HP.</div>
+    </div>
+  </div>
+
+  <!-- troubleshoot -->
+  <div class="step">
+    <div class="step-head">
+      <div class="num">?</div>
+      <h2>Kalau ada yang aneh<small>3 kasus paling sering</small></h2>
+    </div>
+    <div class="step-body">
+      <table>
+        <tr><th style="width:42%">Yang terlihat</th><th>Solusi cepat</th></tr>
+        <tr><td>Website masih tampilan lama</td><td>Tutup semua tab lalu buka lagi. Di laptop tekan <b>Ctrl+Shift+R</b>. Tunggu 2 menit lagi.</td></tr>
+        <tr><td>Foto tidak muncul sesaat setelah terbit</td><td>Normal — GitHub butuh ±1 menit. Foto otomatis muncul sendiri, tidak perlu diapa-apakan.</td></tr>
+        <tr><td>Muncul tulisan “Folder tidak ditemukan (404)”</td><td>Berarti link folder yang ditempel salah. Padahal Anda <b>tidak perlu</b> isi kotak link — kosongkan saja dan pakai pilih foto biasa.</td></tr>
+      </table>
+      <div class="warn">Kalau masih bingung di satu langkah: kirim <b>screenshot layar yang sedang Anda lihat</b> ke chat. Saya tunjukkan tepat tombol mana yang harus diketuk.</div>
+    </div>
+  </div>
+
+  <p class="foot">
+    Laptop Mendungan Online · laptopmedungan.com<br>
+    Panduan ini boleh disimpan / dicetak. Tidak ada langkah tersembunyi — hanya 5.
+  </p>
+</div>
+</body>
+</html>
