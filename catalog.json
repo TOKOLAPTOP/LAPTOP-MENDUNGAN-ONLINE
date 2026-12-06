@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-05T20:27:40.549Z",
+  "updatedAt": "2026-12-06T11:13:05.324Z",
   "products": [
+    {
+      "id": "p1796555574438",
+      "brand": "ACER",
+      "name": "aspire AL14 53M",
+      "price": 5650000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "New Gen13",
+      "specs": "Core i3 1315u\nRam 8 GB\nSSD 512 GB \nIntel UHD graphic\nGaransi april 2027",
+      "images": [
+        "assets/uploads/laptop-p1796555574438-1-1796555578045-exwq.jpg",
+        "assets/uploads/laptop-p1796555574438-2-1796555580677-z00h.jpg",
+        "assets/uploads/laptop-p1796555574438-3-1796555583154-415o.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796555574438-1-1796555578045-exwq.jpg"
+    },
     {
       "id": "p1796355914058",
       "brand": "LENOVO",
