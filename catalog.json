@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-06T11:13:05.324Z",
+  "updatedAt": "2026-12-06T11:19:31.098Z",
   "products": [
+    {
+      "id": "p1796555959759",
+      "brand": "ASUS",
+      "name": "VIVOBOOK E1404FA Ryzen 3",
+      "price": 6950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR AMD Ryzen 3 7320U (8 CPUs) ~ 2.4GHz\n💠 RAM 8 GB\n💠 SSD NVME 512 GB\n💠 VGA AMD RADEON GRAPHIC\n💠 Display 14 inch FHD (1920 x 1080)\n💠 Warna Hitam\n💠 Keyboard Backlight\n💠 Support Fingerprint\n💠 Bateray aman,  awet 3 jam lebih\n💠 Garansi Sampai april 2027\n💠 Kelengkapan Unit, Dus & Charger\n💠 Kondisi (Fisik standar, baterai awet, layar fhd bening, sound jernih, semua port normal)",
+      "images": [
+        "assets/uploads/laptop-p1796555959759-1-1796555963828-beb7.jpg",
+        "assets/uploads/laptop-p1796555959759-2-1796555966428-597t.jpg",
+        "assets/uploads/laptop-p1796555959759-3-1796555968652-wihc.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796555959759-1-1796555963828-beb7.jpg"
+    },
     {
       "id": "p1796555574438",
       "brand": "ACER",
