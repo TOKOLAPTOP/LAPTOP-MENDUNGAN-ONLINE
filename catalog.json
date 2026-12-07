@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T12:36:27.126Z",
+  "updatedAt": "2026-12-07T05:01:34.508Z",
   "products": [
+    {
+      "id": "p1796619685666",
+      "brand": "LENOVO",
+      "name": "Thinkpad L13 GEN 3",
+      "price": 7950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Intel® Core™ i5-1245U /  8GB DDR4 / 256 GB SSD NVME /  Layar 13,3 FHD / Windows 11 Pro 64-Bit / Bt / Webcam / 2 Port USB 3.1 / 1 Port USB-C / HDMI / BLACK",
+      "images": [
+        "assets/uploads/laptop-p1796619685666-1-1796619689787-7lne.jpg",
+        "assets/uploads/laptop-p1796619685666-2-1796619692126-ggau.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796619685666-1-1796619689787-7lne.jpg"
+    },
     {
       "id": "p1796555959759",
       "brand": "ASUS",
