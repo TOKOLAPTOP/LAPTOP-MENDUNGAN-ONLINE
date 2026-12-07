@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T05:14:33.273Z",
+  "updatedAt": "2026-12-07T05:21:24.221Z",
   "products": [
+    {
+      "id": "p1796620878441",
+      "brand": "LENOVO",
+      "name": "V14-G4 AMN/16IN  Ryzen 5",
+      "price": 9250000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "",
+      "specs": "AMD Ryzen 5 7520U / 8GB GDDR5/ Hdd 512GB SSD NVME / Layar 14 FHD LED / NoOs/ Webcam / 2 Port USB 3.2/ 1 Port USB 3.2 Type C / HDMI / Port LAN / Artic Grey",
+      "images": [
+        "assets/uploads/laptop-p1796620878441-1-1796620881551-j7xx.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796620878441-1-1796620881551-j7xx.jpg"
+    },
     {
       "id": "p1796619685666",
       "brand": "LENOVO",
