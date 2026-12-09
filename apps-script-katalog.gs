@@ -16,29 +16,11 @@ const DEFAULT_SPONSORS = [
 // Public, read-only JSON endpoint. Deploy as a web app executing as the owner,
 // with access set to Anyone. The Sheet itself remains private.
 function doGet(e) {
-  e=e||{};const q=e.parameter||{};const book=SpreadsheetApp.openById(CATALOG_SHEET_ID);
-  if(q.action==='setLike')return setGlobalLike_(book,q,e);
-  const stats=readLikeStats_(book,hashVisitor_(q.visitor||''));
-  const payload={updatedAt:new Date().toISOString(),products:readProducts_(book),sponsors:readSponsors_(book),settings:readSettings_(book),likes:stats.counts,myLikes:stats.mine};
-  return respond_(payload,e);
-}
-function likeSheet_(book){let s=book.getSheetByName('Likes');if(!s){s=book.insertSheet('Likes');s.appendRow(['Product ID','Visitor Hash','Liked','Updated At']);}else if(s.getLastRow()===0)s.appendRow(['Product ID','Visitor Hash','Liked','Updated At']);return s;}
-function hashVisitor_(visitor){visitor=String(visitor||'');if(!/^[A-Fa-f0-9]{32,100}$/.test(visitor))return '';const bytes=Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256,visitor);return bytes.map(b=>('0'+((b+256)%256).toString(16)).slice(-2)).join('');}
-function readLikeStats_(book,visitorHash){const s=likeSheet_(book),rows=s.getLastRow()>1?s.getRange(2,1,s.getLastRow()-1,4).getValues():[],counts={},mine=[];rows.forEach(r=>{const id=String(r[0]||'');if(!id||r[2]!==true)return;counts[id]=(counts[id]||0)+1;if(visitorHash&&String(r[1])===visitorHash)mine.push(id);});return {counts:counts,mine:mine};}
-function setGlobalLike_(book,q,e){
-  const visitorHash=hashVisitor_(q.visitor),product=String(q.product||''),want=q.liked==='1';
-  if(!visitorHash)return respond_({error:'Identitas pengunjung tidak valid.'},e);
-  if(!/^[A-Za-z0-9_-]{1,100}$/.test(product))return respond_({error:'ID produk tidak valid.'},e);
-  const cache=CacheService.getScriptCache(),rateKey='like-rate-'+visitorHash;let used=Number(cache.get(rateKey)||0);if(used>=120)return respond_({error:'Batas perubahan suka harian tercapai. Silakan coba besok.'},e);
-  const lock=LockService.getScriptLock();lock.waitLock(12000);
-  try{
-    const s=likeSheet_(book),last=s.getLastRow(),rows=last>1?s.getRange(2,1,last-1,4).getValues():[];let rowIndex=-1;
-    for(let i=0;i<rows.length;i++)if(String(rows[i][0])===product&&String(rows[i][1])===visitorHash){rowIndex=i+2;break;}
-    if(rowIndex<0){s.appendRow([product,visitorHash,want,new Date()]);}else{s.getRange(rowIndex,3,1,2).setValues([[want,new Date()]]);}
-    SpreadsheetApp.flush();used++;cache.put(rateKey,String(used),86400);
-    const stats=readLikeStats_(book,visitorHash);
-    return respond_({ok:true,likes:{[product]:Number(stats.counts[product]||0)},active:stats.mine.includes(product)},e);
-  }finally{lock.releaseLock();}
+  const book = SpreadsheetApp.openById(CATALOG_SHEET_ID);
+  const products = readProducts_(book);
+  const sponsors = readSponsors_(book);
+  const settings = readSettings_(book);
+  return respond_({updatedAt:new Date().toISOString(),products:products,sponsors:sponsors,settings:settings}, e);
 }
 
 function readProducts_(book) {
