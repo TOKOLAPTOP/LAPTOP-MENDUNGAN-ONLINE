@@ -1189,6 +1189,52 @@ const _origRenderAdmin=renderAdmin;
 renderAdmin=function(){_origRenderAdmin();updateSyncBanner()};
 loadLiveCatalog(false);
 
+// === Global like counts shared by all visitors via the private-sheet-backed Apps Script API ===
+const GLOBAL_LIKES_API_URL='https://script.google.com/macros/s/AKfycby6d2Q9q1vgWBTfZrgYsomwJakjycPAsTXuOibmXaGvRDjFtJSc_j1x1crFtYs7hKPf/exec';
+const GLOBAL_VISITOR_KEY='lmo_global_like_visitor';
+const pendingGlobalLikes=new Set();
+function globalVisitorId(){
+  let id=localStorage.getItem(GLOBAL_VISITOR_KEY);
+  if(!id){let bytes=new Uint8Array(24);if(window.crypto&&crypto.getRandomValues)crypto.getRandomValues(bytes);else for(let i=0;i<bytes.length;i++)bytes[i]=Math.floor(Math.random()*256);id=Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');localStorage.setItem(GLOBAL_VISITOR_KEY,id)}
+  return id;
+}
+function callGlobalLikes(params){
+  return new Promise((resolve,reject)=>{
+    let cb='__lmoLike_'+Date.now()+'_'+Math.random().toString(36).slice(2),script=document.createElement('script'),done=false;
+    const cleanup=()=>{if(done)return;done=true;clearTimeout(timer);delete window[cb];script.remove()};
+    const timer=setTimeout(()=>{cleanup();reject(new Error('Server jumlah suka tidak merespons.'))},9000);
+    window[cb]=data=>{cleanup();if(data&&data.error)reject(new Error(data.error));else resolve(data||{})};
+    script.onerror=()=>{cleanup();reject(new Error('Gagal terhubung ke server jumlah suka.'))};
+    script.referrerPolicy='no-referrer';script.src=GLOBAL_LIKES_API_URL+'?'+new URLSearchParams({...params,callback:cb,_:String(Date.now())}).toString();document.head.appendChild(script);
+  });
+}
+async function loadGlobalLikeStats(){
+  try{
+    const data=await callGlobalLikes({action:'state',visitor:globalVisitorId()});
+    likes=(data.likes&&typeof data.likes==='object')?data.likes:{};
+    likedByVisitor={};(Array.isArray(data.myLikes)?data.myLikes:[]).forEach(id=>{likedByVisitor[id]=true});
+    localStorage.setItem('lmo_likes',JSON.stringify(likes));localStorage.setItem('lmo_liked',JSON.stringify(likedByVisitor));
+    renderProducts();
+  }catch(err){console.warn('Jumlah suka global belum dimuat:',err);}
+}
+window.toggleLike=async function(id){
+  if(pendingGlobalLikes.has(id))return;
+  const was=!!likedByVisitor[id],want=!was,oldCount=Number(likes[id]||0);
+  pendingGlobalLikes.add(id);
+  if(want)likedByVisitor[id]=true;else delete likedByVisitor[id];
+  likes[id]=Math.max(0,oldCount+(want?1:-1));renderProducts();
+  try{
+    const data=await callGlobalLikes({action:'setLike',product:id,visitor:globalVisitorId(),liked:want?'1':'0'});
+    if(data.likes&&data.likes[id]!==undefined)likes[id]=Number(data.likes[id])||0;
+    if(data.active)likedByVisitor[id]=true;else delete likedByVisitor[id];
+    localStorage.setItem('lmo_likes',JSON.stringify(likes));localStorage.setItem('lmo_liked',JSON.stringify(likedByVisitor));
+    renderProducts();toast(want?'Suka tercatat untuk semua pengunjung.':'Tanda suka dibatalkan.');
+  }catch(err){
+    likes[id]=oldCount;if(was)likedByVisitor[id]=true;else delete likedByVisitor[id];renderProducts();toast('Jumlah suka global belum tersimpan. Coba lagi setelah API aktif.');console.warn(err);
+  }finally{pendingGlobalLikes.delete(id)}
+};
+loadGlobalLikeStats();
+
 // === Cross-Platform Native App (PWA + Touch Gestures + Back Button) ===
 if('serviceWorker' in navigator){
   window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
