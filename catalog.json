@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-09T07:45:36.495Z",
+  "updatedAt": "2026-12-09T07:53:22.770Z",
   "products": [
+    {
+      "id": "p1796802792694",
+      "brand": "LENOVO",
+      "name": "V14 G3 IAP",
+      "price": 5650000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR Core I3-1215U (8 CPUs) ~ 1.2GHz\n💠 RAM DDR4 8 GB\n💠 SSD NVMe 256 GB\n💠 VGA INTEL UHD GRAPHIC\n💠 Display 14 inch FHD (1920 x 1080)\n💠 Warna Abu Abu\n💠 Bisa 180°\n💠 Bateray aman,  awet 2 jam lebih\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit, Tas & Charger\n💠 Kondisi (Fisik standar, baterai awet, layar fhd bening, sound jernih, semua port normal)",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1796802792694-1-1796802795409-uyfd.jpg",
+        "assets/uploads/laptop-p1796802792694-2-1796802798107-4nvl.jpg",
+        "assets/uploads/laptop-p1796802792694-3-1796802800409-8fme.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796802792694-1-1796802795409-uyfd.jpg"
+    },
     {
       "id": "p1796802326164",
       "brand": "LENOVO",
