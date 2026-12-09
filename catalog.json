@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T05:08:54.421Z",
+  "updatedAt": "2026-12-09T05:11:20.371Z",
   "products": [
+    {
+      "id": "p1796793070085",
+      "brand": "LENOVO",
+      "name": "THINKPAD L13",
+      "price": 4950000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR Core I5-10210U (8 CPUs) ~ 2.1GHz\n💠 RAM DDR4 16 GB \n💠 SSD NVME 256 GB\n💠 VGA INTEL UHD GRAPHIC\n💠 Display 13,3 inch HD (1366 x 768)\n💠 Warna Hitam\n💠 Bisa 180°\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charger",
+      "images": [
+        "assets/uploads/laptop-p1796793070085-1-1796793072693-9or2.jpg",
+        "assets/uploads/laptop-p1796793070085-2-1796793075347-9kvh.jpg",
+        "assets/uploads/laptop-p1796793070085-3-1796793077872-7zru.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1796793070085-1-1796793072693-9or2.jpg"
+    },
     {
       "id": "p1796791995749",
       "brand": "LENOVO",
