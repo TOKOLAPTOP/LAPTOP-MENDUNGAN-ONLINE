@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:14:17.866Z",
+  "updatedAt": "2026-12-09T05:20:36.791Z",
   "products": [
     {
       "id": "p1796793248814",
@@ -705,13 +705,13 @@
     },
     {
       "id": "local-lightspace",
-      "name": "LIGHTSPACE Coffee & Eatery",
-      "category": "Kafe · Mendungan",
-      "description": "Contoh kafe untuk ngopi, makan, atau nugas dekat UMS.",
-      "address": "Jl. Al Ikhlas, Mendungan, Pabelan, Kartasura",
+      "name": "BONE Kopi",
+      "category": "Kafe · Bone",
       "emoji": "🍰",
-      "image": "assets/sponsors/lightspace.png",
-      "link": "https://www.google.com/maps/search/?api=1&query=Lightspace+Coffee+Eatery+Mendungan+Kartasura"
+      "image": "assets/uploads/umkm-local-lightspace-1796793633574-szfv.jpg",
+      "description": "Contoh kafe untuk ngopi, makan, atau nugas dekat UMS.",
+      "address": "Jl. Bobe barat utama no 12 banjarsari surakarta",
+      "link": "https://maps.app.goo.gl/QjsndstsJCe7rkNE6"
     }
   ],
   "settings": {
