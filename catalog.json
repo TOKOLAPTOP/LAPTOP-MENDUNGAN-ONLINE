@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T06:42:53.576Z",
+  "updatedAt": "2026-12-16T06:51:58.472Z",
   "products": [
+    {
+      "id": "p1797403902857",
+      "brand": "LENOVO",
+      "name": "THINKPAD T470 gen6",
+      "price": 3950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR Core I5-6300U (4 CPUs) ~ 2.5GHz\n💠 RAM DDR4 8 GB \n💠 SSD M.2 256 GB\n💠 VGA INTEL HD GRAPHIC\n💠 Display 14 inch HD (1366 x 768)\n💠 Warna Hitam\n💠 Bisa 180°\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797403902857-1-1797403911338-q5yg.jpg",
+        "assets/uploads/laptop-p1797403902857-2-1797403913727-9inj.jpg",
+        "assets/uploads/laptop-p1797403902857-3-1797403915998-gq6l.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797403902857-1-1797403911338-q5yg.jpg"
+    },
     {
       "id": "p1797403363440",
       "brand": "LENOVO",
