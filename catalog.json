@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:06:49.519Z",
+  "updatedAt": "2026-12-16T20:08:37.787Z",
   "products": [
     {
       "id": "p1797451598037",
@@ -12,11 +12,11 @@
       "specs": "Kondisi :\n* Fisik : 95% Mulus (Pemakaian wajar, cek foto). \n* Baterai : Normal (Estimasi 1-3 jam tergantung pemakaian)\n\nKelengkapan:\n • 1x Unit Laptop\n • 1x Charger Original\n • Dusbook",
       "soldOut": false,
       "images": [
-        "assets/uploads/laptop-p1797451598037-1-1797451601038-dg77.jpg",
         "assets/uploads/laptop-p1797451598037-2-1797451603690-4p6v.jpg",
-        "assets/uploads/laptop-p1797451598037-3-1797451606412-58x2.jpg"
+        "assets/uploads/laptop-p1797451598037-3-1797451606412-58x2.jpg",
+        "assets/uploads/laptop-p1797451598037-3-1797451715015-c5bq.jpg"
       ],
-      "image": "assets/uploads/laptop-p1797451598037-1-1797451601038-dg77.jpg"
+      "image": "assets/uploads/laptop-p1797451598037-2-1797451603690-4p6v.jpg"
     },
     {
       "id": "p1797451317629",
