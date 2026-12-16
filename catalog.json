@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T20:26:26.738Z",
+  "updatedAt": "2026-12-16T20:31:53.112Z",
   "products": [
+    {
+      "id": "p1797453107583",
+      "brand": "ACER",
+      "name": "NITRO V15 (ANV15-51-542G)",
+      "price": 11550000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "Cocok untuk gaming, editing & kerja berat",
+      "specs": "Core i5-13420H\nRAM 16GB DDR5\nSSD 512GB NVME\nVGA RTX2050 4GB\nLayar 15.6unch FULLHD 144hz\nKeyboard Backlight\nFullset Dus non Tas",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797453107583-1-1797453110377-ugna.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797453107583-1-1797453110377-ugna.jpg"
+    },
     {
       "id": "p1797452781983",
       "brand": "DELL",
