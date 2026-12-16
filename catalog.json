@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T06:28:04.169Z",
+  "updatedAt": "2026-12-16T06:35:44.993Z",
   "products": [
+    {
+      "id": "p1797402932144",
+      "brand": "Dell",
+      "name": "LATITUDE E7450",
+      "price": 3250000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR Core I5-5300U (4 CPUs) ~ 2.3GHz\n💠 RAM DDR3 8 GB \n💠 SSD SATA 128 GB\n💠 VGA INTEL HD GRAPHIC\n💠 Display 14 inch HD (1366 x 768)\n💠 Warna Hitam\n💠 Keyboard Backlight\n💠 Bisa 180°\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797402932144-1-1797402937050-7qje.jpg",
+        "assets/uploads/laptop-p1797402932144-2-1797402939601-zzv4.jpg",
+        "assets/uploads/laptop-p1797402932144-3-1797402942505-ct71.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797402932144-1-1797402937050-7qje.jpg"
+    },
     {
       "id": "p1797402474807",
       "brand": "HP",
