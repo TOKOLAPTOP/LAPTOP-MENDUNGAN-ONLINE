@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T20:21:15.960Z",
+  "updatedAt": "2026-12-16T20:26:26.738Z",
   "products": [
+    {
+      "id": "p1797452781983",
+      "brand": "DELL",
+      "name": "PRECISION 3551 VGA QUADRO 4GB",
+      "price": 8550000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "",
+      "specs": "DELL PRECISION 3551\nCORE i7-10850H\nRAM 32GB\nSSD 1TB\nVGA QUADRO P620 4GB\nLAYAR 15.6INCH FULLHD\nMulus Normal Siap Pakai\nUnit + Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797452781983-1-1797452784017-fymh.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797452781983-1-1797452784017-fymh.jpg"
+    },
     {
       "id": "p1797452470718",
       "brand": "LENOVO",
