@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T08:35:02.915Z",
+  "updatedAt": "2026-12-16T20:02:08.177Z",
   "products": [
+    {
+      "id": "p1797451317629",
+      "brand": "ACER",
+      "name": "NITRO AN515-57 I9",
+      "price": 14850000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "Cocok untuk gaming, editing & kerja berat",
+      "specs": "- Prosesor : Core i9 11900H (16CPUs) ~2.5GHz\n- VGA 1 : Intel UHD\n- VGA 2 : Nvidia GeForce RTX 3060 VRAM 6GB\n- RAM 16GB\n- SSD 512GB\n- Display : 15,6 inc FHD 165Hz\n- Keyboard : Numeric RGB\n\nKondisi dan kelengkapan :\n- Kelengapan Laptop, Charger dan Tas bawaan. \n- Kondisi Normal sisanya minus pemakaian.",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797451317629-1-1797451320286-eh77.jpg",
+        "assets/uploads/laptop-p1797451317629-2-1797451322705-afkr.jpg",
+        "assets/uploads/laptop-p1797451317629-3-1797451325308-cx7n.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797451317629-1-1797451320286-eh77.jpg"
+    },
     {
       "id": "p1797410091946",
       "brand": "ASUS",
