@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T05:44:28.417Z",
+  "updatedAt": "2026-12-16T06:28:04.169Z",
   "products": [
+    {
+      "id": "p1797402474807",
+      "brand": "HP",
+      "name": "HP 14S-CF1046TU",
+      "price": 3750000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR Celeron N4205U (2 CPUs) ~ 1.8GHz\n💠 RAM DDR4 4 GB \n💠 SSD SATA 256 GB\n💠 VGA INTEL UHD GRAPHIC\n💠 Display 14 inch HD (1366 x 768)\n💠 Warna Silver\n💠 Keyboard Backlight\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charge",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797402474807-1-1797402477376-w0mz.jpg",
+        "assets/uploads/laptop-p1797402474807-2-1797402479742-ep06.jpg",
+        "assets/uploads/laptop-p1797402474807-3-1797402481994-om91.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797402474807-1-1797402477376-w0mz.jpg"
+    },
     {
       "id": "p1797399856827",
       "brand": "LENOVO",
