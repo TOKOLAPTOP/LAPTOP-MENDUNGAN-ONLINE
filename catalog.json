@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T20:14:38.713Z",
+  "updatedAt": "2026-12-16T20:21:15.960Z",
   "products": [
+    {
+      "id": "p1797452470718",
+      "brand": "LENOVO",
+      "name": "THINKPAD T480S",
+      "price": 5750000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Core i7-8550\nRAM 16GB\nSSD 512GB\nVGA GeForce MX150 2GB\nLayar 14inch FULLHD (ada ws samar kecil)\nKEYBOARD BACKLIGHT\nNormal Siap Pakai\nUnit + Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797452470718-1-1797452472975-1x7e.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797452470718-1-1797452472975-1x7e.jpg"
+    },
     {
       "id": "p1797452073565",
       "brand": "DELL",
