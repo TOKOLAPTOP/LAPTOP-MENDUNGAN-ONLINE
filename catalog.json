@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-16T06:51:58.472Z",
+  "updatedAt": "2026-12-16T08:35:02.915Z",
   "products": [
+    {
+      "id": "p1797410091946",
+      "brand": "ASUS",
+      "name": "ROG Strix G614JV",
+      "price": 19850000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "Cocok untuk gaming, editing & kerja berat",
+      "specs": "ASUS ROG STRIX G16 G614JV GAMING\n\n• Intel Core i7-13650HX Gen 13\n• 14 Core / 20 Thread\n• NVIDIA GeForce RTX 4060 8GB GDDR6\n• RAM DDR5 16GB\n• SSD NVMe PCIe 4.0 512GB\n• Layar 16\" WUXGA 2560×1600\n• Refresh Rate 165Hz\n• IPS-level, 100% sRGB\n• MUX Switch + Advanced Optimus\n• Wi-Fi 6E\n• Windows 11",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797410091946-1-1797410095629-s1js.jpg",
+        "assets/uploads/laptop-p1797410091946-2-1797410098079-c4ym.jpg",
+        "assets/uploads/laptop-p1797410091946-3-1797410100507-k8a7.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797410091946-1-1797410095629-s1js.jpg"
+    },
     {
       "id": "p1797403902857",
       "brand": "LENOVO",
