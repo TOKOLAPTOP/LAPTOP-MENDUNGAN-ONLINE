@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T20:08:37.787Z",
+  "updatedAt": "2026-12-16T20:14:38.713Z",
   "products": [
+    {
+      "id": "p1797452073565",
+      "brand": "DELL",
+      "name": "INSPIRON 15 5583",
+      "price": 4950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "CORE i7-8565u\nRAM 8GB\nSSD 128GB\nHDD 1TB\nVGA GEFORCE MX130 4GB\nLAYAR 15.6inch FULLHD\nMulus Normal Siap Pakai\nUnit + Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797452073565-1-1797452076472-dqzq.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797452073565-1-1797452076472-dqzq.jpg"
+    },
     {
       "id": "p1797451598037",
       "brand": "ASUS",
