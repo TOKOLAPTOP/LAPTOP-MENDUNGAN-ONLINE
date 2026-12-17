@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T09:02:40.727Z",
+  "updatedAt": "2026-12-17T09:06:52.695Z",
   "products": [
+    {
+      "id": "p1797498406143",
+      "brand": "HP",
+      "name": "ENVY X360 CONVERTIBLE",
+      "price": 6250000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "HP ENVY X360 CONVERTIBLE 13M-BD0023DX\nCore i7-1165G7\nRAM 8GB\nSSD 512GB NVME\nVGA INTEL IRIS XE\nLayar 13'3 FHD IPS Touch\nFlip 360%\nMulus Normal Siap Pakai\nMINUS SPEAKER NGEPREK \nUnit + Charger + Softcase",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797498406143-1-1797498410096-q459.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797498406143-1-1797498410096-q459.jpg"
+    },
     {
       "id": "p1797498106446",
       "brand": "ASUS",
