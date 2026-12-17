@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T08:55:58.841Z",
+  "updatedAt": "2026-12-17T09:01:52.838Z",
   "products": [
+    {
+      "id": "p1797498106446",
+      "brand": "ASUS",
+      "name": "EXPERTBOOK B5302C",
+      "price": 6950000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "EXPERTBOOK B5302C Slim Ringan Spek Cakep\nCore i7-1165G7 Gen-11\nRAM 16GB\nSSD NVME 1TB 99%\nVGA INTEL IRIS XE GRAPHICS\nLayar 13.3inch FULLHD\nKeyboard Backlight\nFisik pemakaian standar kusem dikit pinggiran + lesung tipis casing bawah + Tombol kb  backspace agak longgar (normal).\nNormal Siap Pakai\nUnit + Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797498106446-1-1797498110400-uekc.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797498106446-1-1797498110400-uekc.jpg"
+    },
     {
       "id": "p1797497748566",
       "brand": "Aftershock",
