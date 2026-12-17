@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T09:06:52.695Z",
+  "updatedAt": "2026-12-17T09:18:13.898Z",
   "products": [
+    {
+      "id": "p1797499089184",
+      "brand": "LENOVO",
+      "name": "x13 touch screen",
+      "price": 4550000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "- Intel Core i5 Gen-10\n- RAM 8GB\n- SSD NVMe 128GB\n- Intel Iris Xe Graphics\n- Touchscreen 13,3\" FHD IPS",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797499089184-1-1797499091435-doy8.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797499089184-1-1797499091435-doy8.jpg"
+    },
     {
       "id": "p1797498406143",
       "brand": "HP",
