@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T20:31:53.112Z",
+  "updatedAt": "2026-12-17T08:39:04.014Z",
   "products": [
+    {
+      "id": "p1797496736365",
+      "brand": "Dell",
+      "name": "DC15255 /AMD Ryzen 7",
+      "price": 9250000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "Cocok untuk gaming, editing & kerja berat",
+      "specs": "AMD Ryzen 7-7730U / 16GB DDR4 / hdd 512GB NVME SSD / layar 15.6 FHD Touchscreen Display / Windows 11 Home / BT / Webcam / Card reader/ 1 Port USB 3.2 / 1 Port USB 2.0/ 1 Port USB 3.2 Type C / HDMI / Carbon Black",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797496736365-1-1797496738885-hkc6.jpg",
+        "assets/uploads/laptop-p1797496736365-2-1797496741670-n70i.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797496736365-1-1797496738885-hkc6.jpg"
+    },
     {
       "id": "p1797453107583",
       "brand": "ACER",
