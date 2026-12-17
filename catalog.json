@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-17T08:39:04.014Z",
+  "updatedAt": "2026-12-17T08:45:20.005Z",
   "products": [
+    {
+      "id": "p1797497112774",
+      "brand": "ASUS",
+      "name": "F1502ZA-WS51 i5-1235U B",
+      "price": 9450000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "Intel® Core™ i5-1235U B/ 8GB DDR4 + 1 SLOT KOSONG/ 512 GB PCIe NVMe SSD / LAYAR 15.6\" FHD / Windows 11 Home / BT / Webcam / 1 Port USB 2.0 / 2 Port USB 3.2 / 1 Port USB 3.2 type C / HDMI / QUIET BLUE",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797497112774-1-1797497114592-pjid.jpg",
+        "assets/uploads/laptop-p1797497112774-2-1797497117707-fpwt.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797497112774-1-1797497114592-pjid.jpg"
+    },
     {
       "id": "p1797496736365",
       "brand": "Dell",
