@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T08:45:20.005Z",
+  "updatedAt": "2026-12-17T08:55:58.841Z",
   "products": [
+    {
+      "id": "p1797497748566",
+      "brand": "Aftershock",
+      "name": "N805Ek i7-8750H",
+      "price": 6850000,
+      "discount": 0,
+      "category": "Gaming",
+      "badge": "Cocok untuk gaming, editing & kerja berat",
+      "specs": "Core i7-8750H\nRAM 8GB\nSSD 128GB\nHDD 1TB\nVGA GTX1050ti 4GB\nLayar 15inch FULLHD\nKeyboard Backlight RGB\nNormal Siap Pakai\nUnit + Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1797497748566-1-1797497756424-7xs0.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1797497748566-1-1797497756424-7xs0.jpg"
+    },
     {
       "id": "p1797497112774",
       "brand": "ASUS",
