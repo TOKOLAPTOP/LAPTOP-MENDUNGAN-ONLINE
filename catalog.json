@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T07:37:03.150Z",
+  "updatedAt": "2026-12-24T07:41:37.025Z",
   "products": [
+    {
+      "id": "p1798098088000",
+      "brand": "HP",
+      "name": "240 G8",
+      "price": 5650000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n💠 PROCESSOR CORE I5-1135G7 (8 CPUs) ~ 2.4GHz\n💠 RAM DDR4 4 GB \n💠 SSD NVMe 512 GB\n💠 VGA INTEL IRIS Xe GRAPHIC\n💠 Display 14 inch HD (1366 x 768)\n💠 Warna Abu Abu\n💠 Bateray aman, Awet 2 Jam Lebih \n💠 Kondisi (fisik standar, layar hd bening, speaker jernih, semua port normal)\n💠 Garansi Toko 1 Bulan\n💠 Kelengkapan Unit,Tas & Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1798098088000-1-1798098091018-gspi.jpg",
+        "assets/uploads/laptop-p1798098088000-2-1798098092906-trem.jpg",
+        "assets/uploads/laptop-p1798098088000-3-1798098094951-y7u3.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1798098088000-1-1798098091018-gspi.jpg"
+    },
     {
       "id": "p1798097814479",
       "brand": "ACER",
