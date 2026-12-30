@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-30T03:11:56.648Z",
+  "updatedAt": "2026-12-30T03:22:16.822Z",
   "products": [
+    {
+      "id": "p1798600927797",
+      "brand": "LENOVO",
+      "name": "THINKPAD T470 I5-7200U",
+      "price": 4450000,
+      "discount": 0,
+      "category": "Desain",
+      "badge": "",
+      "specs": "",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1798600927797-1-1798600930391-0du9.jpg",
+        "assets/uploads/laptop-p1798600927797-2-1798600932511-glbj.jpg",
+        "assets/uploads/laptop-p1798600927797-3-1798600934663-vwj6.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1798600927797-1-1798600930391-0du9.jpg"
+    },
     {
       "id": "p1798600307925",
       "brand": "LENOVO",
