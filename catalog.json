@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-24T07:41:37.025Z",
+  "updatedAt": "2026-12-30T03:08:41.158Z",
   "products": [
+    {
+      "id": "p1798600108741",
+      "brand": "HP",
+      "name": "PROBOOK X360 11 G5 EE",
+      "price": 3750000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1798600108741-1-1798600114359-tdfk.jpg",
+        "assets/uploads/laptop-p1798600108741-2-1798600116977-usyg.jpg",
+        "assets/uploads/laptop-p1798600108741-3-1798600119074-i7mv.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1798600108741-1-1798600114359-tdfk.jpg"
+    },
     {
       "id": "p1798098088000",
       "brand": "HP",
