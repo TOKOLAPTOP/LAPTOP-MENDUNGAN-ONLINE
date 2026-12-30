@@ -1,6 +1,23 @@
 {
-  "updatedAt": "2026-12-30T03:08:41.158Z",
+  "updatedAt": "2026-12-30T03:11:56.648Z",
   "products": [
+    {
+      "id": "p1798600307925",
+      "brand": "LENOVO",
+      "name": "THINKPAD X1 CARBON",
+      "price": 5950000,
+      "discount": 0,
+      "category": "Kuliah",
+      "badge": "",
+      "specs": "SPESIFIKASI : \n 💠 PROCESSOR CORE I5-10310U (8 CPUs) ~ 2.2GHz\n💠 RAM DDR4 8 GB \n💠 SSD NVMe 256 GB\n💠 VGA INTEL UHD GRAPHIC \n💠 Display 14 inch FHD (1920 x 1080)\n💠 Warna Hitam\n💠 Bisa 180°\n💠 Keyboard Backlight \n💠 Support Fingerprint \n💠 Bateray aman, Awet 3 Jam Lebih \n💠 Kondisi (fisik standar, layar fhd bening, speaker jernih, semua port normal)\n💠Garansi Toko 1 Bulan\n💠Kelengkapan Unit, Tas & Charger",
+      "soldOut": false,
+      "images": [
+        "assets/uploads/laptop-p1798600307925-1-1798600310325-hkat.jpg",
+        "assets/uploads/laptop-p1798600307925-2-1798600312503-jj5h.jpg",
+        "assets/uploads/laptop-p1798600307925-3-1798600314571-uefd.jpg"
+      ],
+      "image": "assets/uploads/laptop-p1798600307925-1-1798600310325-hkat.jpg"
+    },
     {
       "id": "p1798600108741",
       "brand": "HP",
